@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy policy — Doc Comments Exporter</title>
+<meta name="description" content="Doc Comments Exporter runs entirely in your browser and never sends your document data to us or any external server." />
+<meta name="robots" content="index, follow" />
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #17201c; --body: #3c4540; --muted: #6f7a74;
+    --line: #e2e5e1; --white: #fff; --pine: #0f5c46; --pine-deep: #0a3f30;
+    --pine-soft: #eaf4ef; --amber: #b56a12; --amber-soft: #fdf3e3;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--body); font: 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: var(--pine); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); background: rgba(251, 250, 247, .94); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 62px; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-weight: 700; letter-spacing: -.015em; }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; display: block; }
+  .pill { font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--pine); background: var(--pine-soft); border: 1px solid #cfe5da; border-radius: 99px; padding: 4px 10px; }
+  main { padding: 46px 0 64px; }
+  article { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 46px 52px 52px; box-shadow: 0 20px 48px -32px rgba(23, 32, 28, .28); }
+  h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.15; letter-spacing: -.025em; color: var(--ink); }
+  .meta { margin: 0 0 26px; color: var(--muted); font-size: 13px; }
+  .callout { margin: 0 0 30px; padding: 18px 20px; border: 1px solid #cfe5da; background: var(--pine-soft); border-radius: 12px; color: #214537; font-size: 15px; line-height: 1.6; }
+  .callout strong { color: var(--pine-deep); }
+  h2 { margin: 36px 0 12px; font-size: 20px; line-height: 1.3; letter-spacing: -.01em; color: var(--ink); padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  p { margin: 0 0 13px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 8px; }
+  strong { color: var(--ink); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: #f2f4f2; border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+  th { background: #f7f8f6; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  td:first-child { color: var(--ink); font-weight: 600; }
+  footer { padding: 0 0 46px; color: var(--muted); font-size: 12.5px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+  .legal { margin: 0; max-width: 560px; }
+  @media (max-width: 680px) {
+    header .wrap { height: auto; padding-top: 10px; padding-bottom: 10px; }
+    .brand { font-size: 14px; white-space: nowrap; }
+    .pill { white-space: nowrap; font-size: 9.5px; padding: 3px 8px; }
+    article { padding: 30px 22px 34px; border-radius: 12px; }
+    h1 { font-size: 29px; }
+    h2 { font-size: 18px; }
+    table, thead, tbody, th, td, tr { display: block; }
+    thead { display: none; }
+    td { border-top: 0; }
+    tr { border-top: 1px solid var(--line); }
+  }
+  @media print {
+    body { background: #fff; font-size: 11pt; }
+    header { display: none; }
+    article { border: 0; box-shadow: none; padding: 0; }
+    h2 { break-after: avoid; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="brand"><img src="data:image/png;base64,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" alt="" />Doc Comments Exporter</span>
+    <span class="pill">Privacy policy</span>
+  </div>
+</header>
+<main class="wrap">
+  <article>
+    <h1>Privacy policy</h1>
+    <p class="meta">Version 1.0 · effective 19 December 2026 · applies to the Doc Comments Exporter Chrome extension and its website</p>
+
+    <div class="callout">
+      <strong>The short version.</strong> Doc Comments Exporter runs entirely inside your browser. It reads the
+      comments and suggestions of the Google Doc, Sheet or Slide you open, formats them on your machine, and saves
+      a file to your computer. We do not run a server that receives, stores or collects your document data.
+      Comment text, quoted text, file names and authors are never sent to us or to any external server for
+      collection. There is no analytics, no tracking, no advertising and no account.
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>
+      Doc Comments Exporter (“the extension”) is published by the seller named in the Chrome Web Store listing
+      (“we”, “us”). You can reach us at <a href="mailto:yuyunsu87@gmail.com">yuyunsu87@gmail.com</a> for any
+      privacy question or request.
+    </p>
+
+    <h2>2. Where your data stays</h2>
+    <ul>
+      <li>The extension runs <strong>entirely in your browser</strong>. We do not operate a backend server that receives, stores or processes your documents, comments or suggestions.</li>
+      <li><strong>Document data is never sent to us or collected by us.</strong> It is read through Google’s own APIs straight into your browser, formatted locally, and handed to your browser’s download function or clipboard. We never receive a copy.</li>
+      <li>There is no analytics, no telemetry, no tracking pixel, no advertising, no data broker and no user account.</li>
+      <li>The website that hosts this policy is a static page with no scripts, no cookies and no analytics.</li>
+    </ul>
+
+    <h2>3. What the extension accesses</h2>
+    <ul>
+      <li><strong>The address of the tab you click on.</strong> The extension reads the active tab’s URL only to recognise a Google Docs, Sheets or Slides file and take its file ID. It does not read page content, keystrokes or anything you type.</li>
+      <li><strong>Comments and suggestions of the file you opened</strong>, through Google’s own APIs, using the Google account permission you approve. This includes comment text, author display names, timestamps, thread status, the quoted text, the position (cell, slide or tab), replies and assignee. The extension only reads this data.</li>
+      <li><strong>Your license key, if you buy Pro</strong>, so the paid features can be unlocked in this browser.</li>
+      <li><strong>Export preferences</strong> (format, filters, last sample file type), so the popup remembers your last choice.</li>
+    </ul>
+    <p>
+      The extension does not read other tabs, your browsing history, Gmail, Google Drive file lists, or any other
+      Google service.
+    </p>
+
+    <h2>4. Network requests — the only times the extension contacts a server</h2>
+    <p>The extension makes requests directly from your browser to these services, and nowhere else:</p>
+    <ul>
+      <li><strong>Google APIs</strong> (<code>docs.googleapis.com</code>, <code>sheets.googleapis.com</code>, <code>slides.googleapis.com</code>, <code>www.googleapis.com</code>) — only for the Google file you opened, using your Google OAuth token, to read its comments and suggestions. Google’s handling of that request is covered by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
+      <li><strong>Polar</strong> (<code>api.polar.sh</code>) — only when you verify a Pro license key. The request contains your license key and our Polar organization ID. It <strong>never</strong> contains document content, comments, file names or anything about your documents. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
+    </ul>
+    <p>
+      There are no other outbound requests. All code ships inside the extension package; the extension does not
+      load or run remote code.
+    </p>
+
+    <h2>5. What is stored, and where</h2>
+    <table>
+      <thead>
+        <tr><th>Stored item</th><th>Where</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>License key, last verification time, key state</td>
+          <td>Your browser’s local extension storage (<code>chrome.storage.local</code>)</td>
+          <td>To keep Pro unlocked without asking you to sign in</td>
+        </tr>
+        <tr>
+          <td>Export preferences (format, filters, last sample type)</td>
+          <td>Your browser’s local extension storage (<code>chrome.storage.local</code>)</td>
+          <td>So the popup remembers your last choice</td>
+        </tr>
+        <tr>
+          <td>Rendered print report HTML</td>
+          <td>In-memory extension session storage (<code>chrome.storage.session</code>)</td>
+          <td>Passed once to the report tab when you press Print; memory-only, cleared when the browser closes</td>
+        </tr>
+        <tr>
+          <td>Document content, comment text, file names, authors</td>
+          <td>Nowhere stored by the extension</td>
+          <td>Never transmitted to us; only written to the export file you choose to save</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      Removing the extension, or using <strong>Reset extension data</strong> in the extension’s settings page,
+      deletes the stored values.
+    </p>
+
+    <h2>6. What we do not do</h2>
+    <ul>
+      <li>We do not collect, transmit, sell, rent or share your document data or personal information.</li>
+      <li>We do not use Google user data for advertising, profiling, credit assessment or training of AI/ML models.</li>
+      <li>We do not let any human read your document content; we could not, even if asked.</li>
+      <li>We do not edit, resolve or delete comments — the extension’s use of Google data is read-only.</li>
+      <li>We do not use cookies, fingerprinting, analytics or third-party trackers.</li>
+    </ul>
+
+    <h2>7. Permissions, and why each is needed</h2>
+    <ul>
+      <li><strong>Storage</strong> — to keep your license key and preferences on your machine.</li>
+      <li><strong>Identity</strong> — to use your Google account sign-in for the Google API request above.</li>
+      <li><strong>Downloads</strong> — to save the export you asked for, with a sensible file name.</li>
+      <li><strong>Access to <code>docs.google.com</code></strong> — to recognise which Google editor file your tab has open (URL only; page content is never read).</li>
+      <li><strong>Access to <code>docs.googleapis.com</code>, <code>sheets.googleapis.com</code>, <code>slides.googleapis.com</code>, <code>www.googleapis.com</code></strong> — to fetch comments and suggestions for the file you opened.</li>
+      <li><strong>Access to <code>api.polar.sh</code></strong> — to verify a Pro license key; no document data is sent.</li>
+      <li><strong>Google account access</strong> — this build asks for the per-file <code>drive.file</code> scope, which reaches only files you grant it; the verified release profile uses the read-only <code>documents.readonly</code>, <code>spreadsheets.readonly</code> and <code>presentations.readonly</code> scopes. In both cases the extension only reads the comments of the file you opened.</li>
+    </ul>
+    <p>
+      The extension does not request access to all websites, to your browsing history, or to other Google services.
+    </p>
+
+    <h2>8. Google API data and Limited Use</h2>
+    <p>
+      The extension’s use of information received from Google APIs adheres to the
+      <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" rel="noopener">Chrome Web Store User Data Policy</a>,
+      including the Limited Use requirements. In plain terms:
+    </p>
+    <ul>
+      <li>Google user data is used only to provide the export feature you requested.</li>
+      <li>It is not transferred to third parties except as needed to provide that feature — and here that means it is never transferred at all.</li>
+      <li>It is not used for advertising, profiling, credit assessment or training models.</li>
+      <li>No human reads your document content.</li>
+    </ul>
+
+    <h2>9. Who else is involved</h2>
+    <ul>
+      <li><strong>Google (Google Workspace APIs)</strong> — receives the request for the file you opened. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
+      <li><strong>Polar (payments and license keys)</strong> — if you buy Pro, checkout runs on Polar as merchant of record, and a license check sends only your key and our organization ID to Polar’s API. Polar handles your payment details; we never see your card number. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
+      <li><strong>Our host for this website</strong> — a static host may keep standard access logs (IP address, user agent) as any web server does.</li>
+    </ul>
+    <p>
+      We do not share your data with anyone else. There are no advertising networks, no analytics services and no
+      data brokers.
+    </p>
+
+    <h2>10. Retention and deletion</h2>
+    <p>
+      We hold no data about you to retain. Anything the extension stores stays in your browser until you remove
+      it. Payment records are held by Polar for as long as tax law requires.
+    </p>
+
+    <h2>11. Your choices and rights</h2>
+    <ul>
+      <li>Revoke the extension’s Google access at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</li>
+      <li>Clear the stored key and preferences from the extension’s settings page.</li>
+      <li>Uninstall the extension at any time; nothing else needs cleaning up.</li>
+      <li>Ask us at <a href="mailto:yuyunsu87@gmail.com">yuyunsu87@gmail.com</a> what we hold about you — the honest answer will be “a purchase record, if you bought a license”.</li>
+    </ul>
+
+    <h2>12. Children</h2>
+    <p>The extension is a work tool intended for adults and is not directed at children under 13.</p>
+
+    <h2>13. Security</h2>
+    <p>
+      The extension runs without a backend, ships no remote code, and asks Google only to read the file you opened.
+      Network calls are made over HTTPS. The license check sends no document data — only the key itself.
+    </p>
+
+    <h2>14. Changes to this policy</h2>
+    <p>
+      If the extension starts doing something new with data, this page will say so before that version ships, and
+      the version line at the top will change. Material changes will also be noted in the extension’s release notes.
+    </p>
+
+    <h2>15. Contact</h2>
+    <p><a href="mailto:yuyunsu87@gmail.com">yuyunsu87@gmail.com</a> — we answer within two business days.</p>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Doc Comments Exporter</span>
+    <p class="legal">Not affiliated with, endorsed by, or sponsored by Google. Google Docs, Google Sheets, Google Slides and Google Drive are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
