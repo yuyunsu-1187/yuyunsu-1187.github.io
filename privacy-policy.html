@@ -115,7 +115,7 @@
     <p>The extension makes requests directly from your browser to these services, and nowhere else:</p>
     <ul>
       <li><strong>Google APIs</strong> (<code>docs.googleapis.com</code>, <code>sheets.googleapis.com</code>, <code>slides.googleapis.com</code>, <code>www.googleapis.com</code>) — only for the Google file you opened, using your Google OAuth token, to read its comments and suggestions. Google’s handling of that request is covered by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
-      <li><strong>Polar</strong> (<code>api.polar.sh</code>) — only when you verify a Pro license key. The request contains your license key and our Polar organization ID. It <strong>never</strong> contains document content, comments, file names or anything about your documents. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
+      <li><strong>Polar</strong> (<code>api.polar.sh</code>) — only when you verify a Pro license key. The request contains your license key, our Polar organization ID and this product’s benefit ID. It <strong>never</strong> contains document content, comments, file names or anything about your documents. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
     </ul>
     <p>
       There are no other outbound requests. All code ships inside the extension package; the extension does not
@@ -194,7 +194,7 @@
     <h2>9. Who else is involved</h2>
     <ul>
       <li><strong>Google (Google Workspace APIs)</strong> — receives the request for the file you opened. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
-      <li><strong>Polar (payments and license keys)</strong> — if you buy Pro, checkout runs on Polar as merchant of record, and a license check sends only your key and our organization ID to Polar’s API. Polar handles your payment details; we never see your card number. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
+      <li><strong>Polar (payments and license keys)</strong> — if you buy Pro, checkout runs on Polar as merchant of record, and a license check sends only your key, our organization ID and this product’s benefit ID to Polar’s API. Polar handles your payment details; we never see your card number. See <a href="https://polar.sh/legal/privacy" rel="noopener">Polar’s privacy policy</a>.</li>
       <li><strong>Our host for this website</strong> — a static host may keep standard access logs (IP address, user agent) as any web server does.</li>
     </ul>
     <p>
@@ -222,7 +222,8 @@
     <h2>13. Security</h2>
     <p>
       The extension runs without a backend, ships no remote code, and asks Google only to read the file you opened.
-      Network calls are made over HTTPS. The license check sends no document data — only the key itself.
+      Network calls are made over HTTPS. The license check sends no document data — only the key itself and
+      public product identifiers (organization and benefit IDs).
     </p>
 
     <h2>14. Changes to this policy</h2>
