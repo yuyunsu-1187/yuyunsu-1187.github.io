@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Terms of Use — Quote and Invoice Extractor API</title>
+<meta name="description" content="Terms of use for the Quote and Invoice Extractor API offered on RapidAPI: deterministic parsing, best-effort results, no document text stored." />
+<meta name="robots" content="index, follow" />
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #17201c; --body: #3c4540; --muted: #6f7a74;
+    --line: #e2e5e1; --white: #fff; --pine: #0f5c46; --pine-deep: #0a3f30;
+    --pine-soft: #eaf4ef; --amber: #b56a12; --amber-soft: #fdf3e3;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--body); font: 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: var(--pine); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); background: rgba(251, 250, 247, .94); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 62px; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); font-weight: 700; letter-spacing: -.015em; }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; display: block; }
+  .pill { font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--pine); background: var(--pine-soft); border: 1px solid #cfe5da; border-radius: 99px; padding: 4px 10px; }
+  main { padding: 46px 0 64px; }
+  article { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 46px 52px 52px; box-shadow: 0 20px 48px -32px rgba(23, 32, 28, .28); }
+  h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.15; letter-spacing: -.025em; color: var(--ink); }
+  .meta { margin: 0 0 26px; color: var(--muted); font-size: 13px; }
+  .callout { margin: 0 0 30px; padding: 18px 20px; border: 1px solid #cfe5da; background: var(--pine-soft); border-radius: 12px; color: #214537; font-size: 15px; line-height: 1.6; }
+  .callout strong { color: var(--pine-deep); }
+  h2 { margin: 36px 0 12px; font-size: 20px; line-height: 1.3; letter-spacing: -.01em; color: var(--ink); padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  p { margin: 0 0 13px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 8px; }
+  strong { color: var(--ink); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: #f2f4f2; border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+  th { background: #f7f8f6; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  td:first-child { color: var(--ink); font-weight: 600; }
+  footer { padding: 0 0 46px; color: var(--muted); font-size: 12.5px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+  .legal { margin: 0; max-width: 560px; }
+  @media (max-width: 680px) {
+    header .wrap { height: auto; padding-top: 10px; padding-bottom: 10px; }
+    .brand { font-size: 14px; white-space: nowrap; }
+    .pill { white-space: nowrap; font-size: 9.5px; padding: 3px 8px; }
+    article { padding: 30px 22px 34px; border-radius: 12px; }
+    h1 { font-size: 29px; }
+    h2 { font-size: 18px; }
+    table, thead, tbody, th, td, tr { display: block; }
+    thead { display: none; }
+    td { border-top: 0; }
+    tr { border-top: 1px solid var(--line); }
+  }
+  @media print {
+    body { background: #fff; font-size: 11pt; }
+    header { display: none; }
+    article { border: 0; box-shadow: none; padding: 0; }
+    h2 { break-after: avoid; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="brand">Yunsu Studio</span>
+    <span class="pill">API terms of use</span>
+  </div>
+</header>
+<main class="wrap">
+  <article>
+    <h1>Terms of Use — Quote and Invoice Extractor API</h1>
+    <p class="meta">Version 1.0 · effective 23 December 2026 · applies to the “Quote and Invoice Extractor” API offered on RapidAPI by Yunsu Studio</p>
+
+    <div class="callout">
+      <strong>The short version.</strong> Quote and Invoice Extractor turns raw invoice, quote and receipt text into
+      structured JSON using fixed rules. It does not use AI services and does not store your document text. Results are
+      provided “as is” and may need a human check — always verify important numbers against the source document. Billing,
+      API keys and access control are handled by RapidAPI.
+    </div>
+
+    <h2>1. Who we are and how these terms apply</h2>
+    <p>
+      The Quote and Invoice Extractor API (“the API”) is published by Yunsu Studio (“we”, “us”), an independent developer,
+      through the RapidAPI marketplace. By subscribing to or calling the API you agree to these Terms of Use together with
+      the RapidAPI Terms of Service and the terms of the plan you select on RapidAPI. RapidAPI operates the gateway,
+      authentication, quotas and billing; where these terms conflict with RapidAPI’s terms, RapidAPI’s terms govern your use
+      of the marketplace.
+    </p>
+
+    <h2>2. What the API does</h2>
+    <ul>
+      <li>It extracts fields from text you supply — <code>document_type</code>, <code>vendor</code>, <code>document_number</code>, <code>issue_date</code>, <code>due_date</code>, <code>currency</code>, <code>subtotal</code>, <code>tax</code>, <code>total</code>, <code>line_items</code>, <code>status</code>, <code>confidence</code> and <code>review_reasons</code> — and returns them as JSON.</li>
+      <li>It uses deterministic rules and regular expressions only. It does not call AI models or external services, and the same input returns the same output.</li>
+      <li>It is a data-extraction tool, not accounting, tax, legal or financial advice. You remain responsible for how you use the output.</li>
+    </ul>
+
+    <h2>3. Accuracy and “Needs review” results</h2>
+    <p>
+      Extraction, and line-item parsing in particular, is best effort. Each response carries <code>status</code>,
+      <code>confidence</code> and <code>review_reasons</code> so your pipeline can flag uncertain results
+      (<code>status: "Needs review"</code>) for a human check. Do not use the output as the sole basis for payments, tax
+      filings or other decisions where an error could cause loss; verify against the source document.
+    </p>
+
+    <h2>4. Your responsibilities</h2>
+    <ul>
+      <li>You must have the right to process any text you send to the API. Do not submit unlawful content, or personal data you are not permitted to share with a third-party API.</li>
+      <li>Do not attempt to bypass rate limits, quotas or authentication, or call the API in a way that degrades the service for other users.</li>
+      <li>Technical limits: 1–80,000 characters per document and 1–20 documents per batch call. Requests outside these limits are rejected with HTTP 422.</li>
+      <li>You must comply with RapidAPI’s terms and acceptable-use rules, under which your API key is issued.</li>
+    </ul>
+
+    <h2>5. Privacy and data handling</h2>
+    <ul>
+      <li><strong>Document text is not stored.</strong> The text you send is processed in memory to produce the response. The API keeps no database, writes no files and does not log document content.</li>
+      <li><strong>Access logs.</strong> Our hosting provider keeps standard access logs for each request (method, path, status code and timing). These logs do not contain the document text.</li>
+      <li><strong>Keys and payments.</strong> API keys, subscription plans, usage metering and payments are handled by RapidAPI. We do not receive your payment card details.</li>
+      <li>Do not submit confidential information you are not authorised to send to a third-party service.</li>
+    </ul>
+
+    <h2>6. Availability and changes</h2>
+    <p>
+      The API is currently offered on a free plan. It may be idle during periods without traffic, in which case the first
+      response can take roughly 15–30 seconds. We may change, limit, suspend or discontinue the API (in whole or in part)
+      and may update these terms from time to time; the current version is always posted on this page. Continued use after
+      an update means you accept the updated terms.
+    </p>
+
+    <h2>7. Disclaimer and limitation of liability</h2>
+    <p>
+      The API is provided “as is” and “as available”, without warranties of any kind, express or implied, including
+      accuracy, completeness, fitness for a particular purpose or uninterrupted availability. To the maximum extent
+      permitted by law, we are not liable for any indirect, incidental, special or consequential damages, loss of profits
+      or loss arising from reliance on extracted data. Nothing in these terms limits liability that cannot be limited by
+      applicable law.
+    </p>
+
+    <h2>8. Support</h2>
+    <p>
+      Questions, bug reports or data-related requests: use the <strong>Contact Provider</strong> button on the API’s page
+      in RapidAPI Hub. We answer on a best-effort basis.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Yunsu Studio publishes the Quote and Invoice Extractor API on RapidAPI. For any question about these terms, please
+      contact us through the Contact Provider button on the API’s RapidAPI Hub page.
+    </p>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="legal">© 2026 Yunsu Studio · Quote and Invoice Extractor API · Terms of Use v1.0 (23 December 2026)</p>
+    <p class="legal"><a href="./">Yunsu Studio</a> · <a href="privacy-policy.html">Doc Comments Exporter privacy policy</a></p>
+  </div>
+</footer>
+</body>
+</html>
