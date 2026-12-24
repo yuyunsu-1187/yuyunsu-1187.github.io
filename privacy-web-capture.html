@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>개인정보처리방침 — 웹 페이지 캡처 &amp; 마크업</title>
+<meta name="description" content="웹 페이지 캡처 & 마크업 Chrome 확장은 전부 브라우저 안에서만 동작하며, 캡처 이미지나 페이지 내용을 어떤 서버로도 보내지 않습니다. 계정·광고·분석·결제 서비스가 없습니다." />
+<meta name="robots" content="index, follow" />
+<style>
+  :root {
+    --paper: #f8fafc; --ink: #0f172a; --body: #334155; --muted: #64748b;
+    --line: #e2e8f0; --white: #fff; --brand: #2563eb; --brand-deep: #1d4ed8;
+    --brand-soft: #eff6ff; --teal: #0f766e; --teal-soft: #f0fdfa;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--body); font: 16px/1.7 var(--sans); -webkit-font-smoothing: antialiased; word-break: keep-all; }
+  a { color: var(--brand); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); background: rgba(248, 250, 252, .94); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 800; letter-spacing: -.015em; font-size: 15px; }
+  .brand .mark { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #3b82f6, #6366f1); color: #fff; display: grid; place-items: center; flex: none; }
+  .pill { font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--brand); background: var(--brand-soft); border: 1px solid #bfdbfe; border-radius: 99px; padding: 4px 10px; white-space: nowrap; }
+  main { padding: 42px 0 56px; }
+  article { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 44px 50px 50px; box-shadow: 0 20px 48px -32px rgba(15, 23, 42, .25); }
+  h1 { margin: 0 0 8px; font-size: 34px; line-height: 1.2; letter-spacing: -.025em; color: var(--ink); }
+  .meta { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+  .callout { margin: 0 0 28px; padding: 18px 20px; border: 1px solid #bfdbfe; background: var(--brand-soft); border-radius: 12px; color: #1e3a8a; font-size: 15px; line-height: 1.65; }
+  .callout strong { color: var(--brand-deep); }
+  h2 { margin: 34px 0 12px; font-size: 20px; line-height: 1.3; letter-spacing: -.01em; color: var(--ink); padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 8px; }
+  strong { color: var(--ink); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: #f1f5f9; border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+  th { background: #f8fafc; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  td:first-child { color: var(--ink); font-weight: 600; }
+  .en { border-top: 1px solid var(--line); margin-top: 38px; padding-top: 8px; }
+  .en h2 { border-bottom: 0; }
+  footer { padding: 0 0 46px; color: var(--muted); font-size: 12.5px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+  .legal { margin: 0; max-width: 600px; }
+  @media (max-width: 680px) {
+    header .wrap { height: auto; padding-top: 10px; padding-bottom: 10px; }
+    .brand { font-size: 14px; }
+    article { padding: 28px 20px 32px; border-radius: 12px; }
+    h1 { font-size: 27px; }
+    h2 { font-size: 18px; }
+    table, thead, tbody, th, td, tr { display: block; }
+    thead { display: none; }
+    td { border-top: 0; }
+    tr { border-top: 1px solid var(--line); }
+  }
+  @media print {
+    body { background: #fff; font-size: 11pt; }
+    header { display: none; }
+    article { border: 0; box-shadow: none; padding: 0; }
+    h2 { break-after: avoid; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3"></path><path d="M16 4h3a1 1 0 0 1 1 1v3"></path><path d="M20 16v3a1 1 0 0 1-1 1h-3"></path><path d="M8 20H5a1 1 0 0 1-1-1v-3"></path><circle cx="12" cy="12" r="3"></circle></svg>
+      </span>
+      웹 페이지 캡처 &amp; 마크업
+    </span>
+    <span class="pill">Privacy policy</span>
+  </div>
+</header>
+<main class="wrap">
+  <article>
+    <h1>개인정보처리방침</h1>
+    <p class="meta">버전 1.0 · 시행일 2026년 12월 24일 · 적용 대상: Chrome 확장 프로그램 “웹 페이지 캡처 &amp; 마크업”(이하 “확장”)</p>
+
+    <div class="callout">
+      <strong>한 줄 요약.</strong> 이 확장은 전부 브라우저 안에서만 동작합니다. 캡처한 이미지와 페이지 내용은
+      사용자의 컴퓨터 밖으로 나가지 않으며, 개발자를 포함한 어떤 서버로도 전송·수집·저장되지 않습니다.
+      계정 가입이 없고, 광고·추적·분석 도구도 없습니다.
+    </div>
+
+    <h2>1. 누가 이 확장을 제공하나요</h2>
+    <p>
+      이 확장은 Chrome 웹 스토어 등록정보에 표시된 개발자가 무료로 제공합니다(“개발자”, “우리”).
+      이 확장은 Google이 제작하거나 후원하지 않습니다.
+    </p>
+
+    <h2>2. 수집하지 않는 정보</h2>
+    <p>이 확장은 아래 정보를 <strong>수집하거나 외부로 전송하지 않습니다</strong>.</p>
+    <ul>
+      <li>캡처한 스크린샷 이미지와 그 안에 담긴 모든 내용</li>
+      <li>사용자가 보고 있는 웹 페이지의 본문·주소·제목·양식 입력값</li>
+      <li>이름, 이메일 주소, 전화번호 같은 개인식별정보</li>
+      <li>방문 기록, 검색어, 쿠키, 기기 식별자</li>
+    </ul>
+    <p>
+      확장은 브라우저가 요청한 <strong>현재 탭 화면을 캡처하는 기능</strong>만 수행하며, 캡처 이미지는 편집 화면으로
+      전달되어 사용자가 복사하거나 저장할 때 사용자의 기기에서만 처리됩니다.
+    </p>
+
+    <h2>3. 데이터가 머무는 곳</h2>
+    <table>
+      <thead>
+        <tr><th>항목</th><th>어디에</th><th>왜</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>캡처 타일 이미지(최근 3개)</td>
+          <td>브라우저 내부의 로컬 저장소(IndexedDB)</td>
+          <td>캡처한 화면을 편집 화면으로 전달하고, 최근 캡처만 임시로 유지하기 위해</td>
+        </tr>
+        <tr>
+          <td>편집 도구 설정(마지막 도구·색상·두께·확대 비율)</td>
+          <td>브라우저 로컬 확장 저장소(<code>chrome.storage.local</code>)</td>
+          <td>다음에 열었을 때 마지막 설정을 그대로 쓰기 위해</td>
+        </tr>
+        <tr>
+          <td>복사·저장한 PNG 파일</td>
+          <td>사용자의 클립보드 또는 다운로드 폴더</td>
+          <td>사용자가 요청한 저장 동작을 수행하기 위해</td>
+        </tr>
+        <tr>
+          <td>그 밖의 캡처 내용·페이지 내용</td>
+          <td>어디에도 저장되지 않음</td>
+          <td>외부로 전송하지 않음</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. 네트워크 요청 — 외부 통신은 없습니다</h2>
+    <ul>
+      <li>이 확장은 <strong>어떤 서버와도 통신하지 않습니다</strong>. 외부 API 호출, 원격 스크립트, CDN, 외부 폰트를 사용하지 않습니다.</li>
+      <li>결제·라이선스 서비스(<strong>Polar 등</strong>)를 사용하지 않으며, 유료 기능이나 계정 로그인이 없습니다.</li>
+      <li><strong>분석·텔레메트리·광고·트래킹 픽셀을 사용하지 않습니다.</strong></li>
+      <li>확장 패키지에 포함된 코드만 실행하며, 원격 코드를 내려받아 실행하지 않습니다.</li>
+    </ul>
+
+    <h2>5. 권한과 사용 사유</h2>
+    <ul>
+      <li><strong>activeTab</strong> — 사용자가 이 확장의 팝업이나 단축키로 캡처를 요청한 바로 그 탭의 화면만 캡처합니다.</li>
+      <li><strong>scripting</strong> — 캡처를 요청한 탭에 영역 선택 안내(오버레이)와 전체 페이지 스크롤 캡처 도우미를 잠시 주입합니다.</li>
+      <li><strong>storage</strong> — 편집 도구 설정을 사용자의 브라우저에만 저장합니다.</li>
+      <li><strong>downloads</strong> — 사용자가 “PNG 저장”을 눌렀을 때 캡처 이미지를 다운로드 폴더에 저장합니다.</li>
+    </ul>
+    <p>모든 웹사이트에 대한 상시 접근 권한(<code>host_permissions</code>)은 요청하지 않습니다.</p>
+
+    <h2>6. 하지 않는 일</h2>
+    <ul>
+      <li>캡처 이미지나 페이지 내용을 수집·전송·판매·대여·공유하지 않습니다.</li>
+      <li>어떤 데이터도 광고, 프로파일링, 신용 평가, AI/ML 모델 학습에 사용하지 않습니다.</li>
+      <li>사용자 몰래 백그라운드에서 화면을 캡처하지 않습니다. 캡처는 사용자가 직접 누르거나 단축키를 눌렀을 때만 시작됩니다.</li>
+      <li>쿠키, 핑거프린팅, 분석, 제3자 추적기를 사용하지 않습니다.</li>
+    </ul>
+
+    <h2>7. 보관과 삭제</h2>
+    <p>
+      개발자는 사용자에 대해 보관하는 데이터가 없습니다. 확장이 브라우저에 남기는 값(최근 캡처 3개와 도구 설정)은
+      Chrome에서 확장을 삭제하면 함께 삭제됩니다. 언제든지 확장을 제거하기만 하면 됩니다.
+    </p>
+
+    <h2>8. 아동</h2>
+    <p>이 확장은 일반 사용자를 위한 생산성 도구이며, 만 13세 미만 아동을 대상으로 하지 않습니다.</p>
+
+    <h2>9. 보안</h2>
+    <p>
+      이 확장은 백엔드 서버가 없고, 원격 코드를 싣지 않으며, 모든 처리를 사용자의 브라우저 안에서 메모리와
+      로컬 저장소만으로 수행합니다. 외부로 나가는 통신 자체가 없으므로 전송 중 데이터가 노출될 경로도 없습니다.
+    </p>
+
+    <h2>10. 방침 변경</h2>
+    <p>
+      향후 이 확장이 데이터를 다루는 방식이 바뀌면, 해당 버전을 배포하기 전에 이 페이지를 먼저 고치고
+      상단의 버전과 시행일을 갱신합니다. 중요한 변경은 확장의 업데이트 안내에도 함께 적습니다.
+    </p>
+
+    <h2>11. 문의</h2>
+    <p>
+      개인정보 처리에 관한 문의는 Chrome 웹 스토어 등록정보의 <strong>개발자 지원</strong> 링크 또는
+      <a href="https://github.com/yuyunsu-1187" rel="noopener">github.com/yuyunsu-1187</a>로 남겨 주세요.
+    </p>
+
+    <section class="en" lang="en">
+      <h2>English summary</h2>
+      <div class="callout">
+        <strong>The short version.</strong> Web Page Capture &amp; Markup runs entirely inside your browser. It captures
+        the visible tab screen only when you click the extension or press its keyboard shortcut, lets you annotate the
+        image locally, and copies or saves it to your own device. Nothing — no screenshot, page content, URL, account
+        data or usage data — is sent to us or to any server. There is no account, no analytics, no tracking, no
+        advertising and no payment or license service (Polar or otherwise). The extension makes no network requests at
+        all and loads no remote code.
+      </div>
+      <p><strong>Permissions.</strong> <code>activeTab</code> (capture the tab you invoked the extension on),
+        <code>scripting</code> (show the region-selection overlay and the full-page scroll helper on that tab),
+        <code>storage</code> (remember pen/color/zoom preferences locally), <code>downloads</code> (save a PNG when you
+        ask). No host permissions are requested.</p>
+      <p><strong>Local storage.</strong> The last three captured images are kept briefly in the browser’s local
+        IndexedDB to hand them to the editor tab; tool preferences are kept in <code>chrome.storage.local</code>.
+        Uninstalling the extension removes them.</p>
+      <p><strong>Contact.</strong> Use the developer support link on the Chrome Web Store listing or
+        <a href="https://github.com/yuyunsu-1187" rel="noopener">github.com/yuyunsu-1187</a>.</p>
+    </section>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 웹 페이지 캡처 &amp; 마크업</span>
+    <p class="legal">이 확장은 Google이 제작·후원하지 않으며, Chrome은 Google LLC의 상표입니다. 이 문서는 확장 버전 0.1.0에 적용됩니다.</p>
+  </div>
+</footer>
+</body>
+</html>
